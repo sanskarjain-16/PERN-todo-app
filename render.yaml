@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: frontend
+    env: static
+    buildCommand: npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://pern-todo-backend-1.onrender.com
